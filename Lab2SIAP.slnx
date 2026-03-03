@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab2SIAP/Lab2SIAP.vcxproj" Id="0301e1dd-7ce9-4523-9d53-e95cd4e590a3" />
+</Solution>
